@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { MyContext } from "./config/store";
+import { MyContext } from "./config/Store";
 import { ThemeContext } from "./config/Theme";
 
 const About = () => {
