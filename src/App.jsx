@@ -1,6 +1,6 @@
 import { useContext } from "react"
 import { ThemeContext } from "./config/Theme"
-import About from "./ChangeTheme"
+import About from "./ChangeTheme.jsx"
 import "./App.css"
 
 const App = () => {
