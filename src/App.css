@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#main-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Natural Light & Dark Backgrounds */
+.light-mode {
+  background-color: #f4f4f5;
+  color: #18181b;
+}
+
+.dark-mode {
+  background-color: #09090b; /* Rich matte black, not pure gray */
+  color: #f4f4f5;
+}
+
+/* Card Design with Subtle Hand-crafted Borders */
+#counter-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 28px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.light-mode #counter-card {
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.dark-mode #counter-card {
+  background-color: #121215;
+  border: 1px solid #27272a; /* Clean subtle border used by developers */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Header & Badge */
+#card-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.light-mode #badge {
+  background-color: #f4f4f5;
+  color: #71717a;
+  border: 1px solid #e4e4e7;
+}
+
+.dark-mode #badge {
+  background-color: #1a1a1e;
+  color: #a1a1aa;
+  border: 1px solid #27272a;
+}
+
+#main-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+/* Body Layout */
+#counter-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Theme Toggle Button (Clean Minimalist Pill) */
+#theme-btn {
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.light-mode #theme-btn {
+  background: #f4f4f5;
+  color: #3f3f46;
+  border: 1px solid #d4d4d8;
+}
+
+.light-mode #theme-btn:hover {
+  background: #e4e4e7;
+}
+
+.dark-mode #theme-btn {
+  background: #18181b;
+  color: #d4d4d8;
+  border: 1px solid #27272a;
+}
+
+.dark-mode #theme-btn:hover {
+  background: #27272a;
+}
+
+/* Counter Display Box */
+#display-box {
+  width: 100%;
+  padding: 24px 16px;
+  border-radius: 14px;
+  text-align: center;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.light-mode #display-box {
+  background-color: #fafafa;
+  border: 1px solid #f0f0f2;
+}
+
+.dark-mode #display-box {
+  background-color: #161619;
+  border: 1px solid #1e1e24;
+}
+
+#count-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  color: #71717a;
+  margin-bottom: 4px;
+}
+
+#count-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 3.5rem;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.light-mode #count-number {
+  color: #09090b;
+}
+
+.dark-mode #count-number {
+  color: #fafafa;
+}
+
+/* Controls Row */
+#controls-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  width: 100%;
+}
+
+#controls-row button {
+  padding: 12px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#controls-row button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Increase Button (Primary Clean Accent) */
+#inc-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #1d4ed8;
+}
+
+#inc-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Decrease Button */
+#dec-btn {
+  border: 1px solid transparent;
+}
+
+.light-mode #dec-btn {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.dark-mode #dec-btn {
+  background-color: #2a1215;
+  color: #fca5a5;
+  border-color: #581c87;
+}
+
+#dec-btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+/* Reset Button */
+#reset-btn {
+  padding: 12px 12px;
+}
+
+.light-mode #reset-btn {
+  background-color: #f4f4f5;
+  color: #3f3f46;
+  border: 1px solid #d4d4d8;
+}
+
+.dark-mode #reset-btn {
+  background-color: #18181b;
+  color: #d4d4d8;
+  border: 1px solid #27272a;
+}
+
+.light-mode #reset-btn:hover {
+  background-color: #e4e4e7;
+}
+
+.dark-mode #reset-btn:hover {
+  background-color: #27272a;
+}
+
+/* Disabled State */
+#controls-row button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.dark-mode #controls-row button:disabled {
+  background-color: #18181b;
+  color: #71717a;
+  border-color: #27272a;
+}
